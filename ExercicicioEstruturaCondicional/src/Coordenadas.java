@@ -10,7 +10,7 @@ public class Coordenadas {
 		
 		System.out.println("Insira o Valor do Eixo X: ");
 		eixoX = sc.nextDouble();
-		System.out.println("Insira o valor do Eixo Y: ");
+		System.out.println("Insira o Valor do Eixo Y: ");
 		eixoY = sc.nextDouble();
 		
 		if (eixoX == 0.0 && eixoY == 0.0) {
