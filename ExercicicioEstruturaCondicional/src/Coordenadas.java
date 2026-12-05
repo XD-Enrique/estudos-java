@@ -10,19 +10,23 @@ public class Coordenadas {
 		
 		System.out.println("Insira o Valor do Eixo X: ");
 		eixoX = sc.nextDouble();
-		System.out.println("Insira p valpr do Eixo Y: ");
+		System.out.println("Insira o valor do Eixo Y: ");
 		eixoY = sc.nextDouble();
 		
-		if (eixoX == 0 || eixoY == 0) {
-			System.out.println("Um dos valores esta no ponto de origem.");
-		} else if (eixoX > 0 & eixoY > 0) {
-			System.out.println("Localização: Quandrante 2.");
-		} else if (eixoX < 0 & eixoY < 0) {
-			System.out.println("Loalização: Quadrante 3.");
-		} else if (eixoX < 0 & eixoY > 0) {
-			System.out.println("Localização: Quadrante 1.");
+		if (eixoX == 0.0 && eixoY == 0.0) {
+			System.out.println("Localizacao: Ponto de Origem.");
+		} else if (eixoX == 0.0) {
+			System.out.println("Localizacao: Eixo Y.");
+		} else if (eixoY == 0.0) {
+			System.out.println("Localizacao: Eixo X.");
+		} else if (eixoX > 0.0 && eixoY > 0.0) {
+			System.out.println("Localizacao: Quadrante 1.");
+		} else if (eixoX < 0.0 && eixoY < 0.0) {
+			System.out.println("Localizacao: Quadrante 3.");
+		} else if (eixoX < 0.0 && eixoY > 0.0) {
+			System.out.println("Localizacao: Quadrante 2.");
 		} else {
-			System.out.println("Localização: Quadrante 4.");
+			System.out.println("Localizacao: Quadrante 4.");
 		}
 		
 		sc.close();
